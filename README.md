@@ -2,8 +2,9 @@
 
 Простенька, але захоплива гра для Lilka, де потрібно вгадати число від 0 до 100.
 
-<img width="564" height="240" alt="gues number" src="https://github.com/user-attachments/assets/9655bf39-fba5-4f03-89f4-014d6781c96d" />
+<img width="562" height="240" alt="gues-number-ua" src="https://github.com/user-attachments/assets/344ff67a-e908-42b9-8c14-dca49a1a026f" />
 
+<img width="564" height="240" alt="gues number" src="https://github.com/user-attachments/assets/9655bf39-fba5-4f03-89f4-014d6781c96d" />
 ## 🎮 Як грати
 
 - **UP/DOWN** — змінити число
